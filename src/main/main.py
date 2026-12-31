@@ -1,5 +1,6 @@
-from trainer.train import Trainer
+# from trainer.train import Trainer
 from argparse import ArgumentParser
+from predict import create_marseille_context
 
 def args_parser():
     parser = ArgumentParser()
@@ -11,7 +12,8 @@ def args_parser():
     return parser.parse_args()
 
 if __name__ == '__main__':
-    args = args_parser()
-    trainer = Trainer(args.training_dataset, args.contextual_dataset)
-    trainer.HubLogin()
-    trainer.train(args.base_model_name)
+    # args = args_parser()
+    # trainer = Trainer(args.training_dataset, args.contextual_dataset)
+    # trainer.HubLogin()
+    # trainer.train(args.base_model_name)
+    create_marseille_context()
